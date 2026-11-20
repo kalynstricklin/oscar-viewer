@@ -47,7 +47,7 @@ import {
     VideoGuideEntry,
     VideoGuideTrackId,
 } from '@/lib/data/oscar/VideoGuidesCatalog';
-import {HELP_CONTENT} from "@/locales/help_content";
+import {HELP_CONTENT} from "@/locales/help-dialog";
 
 
 const touchSafeButtonSx = {

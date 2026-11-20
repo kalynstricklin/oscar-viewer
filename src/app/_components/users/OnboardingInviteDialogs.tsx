@@ -45,7 +45,7 @@ import {
     normalizeBaseOrigin,
     parseBulkUserRoster,
 } from '@/lib/data/oscar/AuthSessionApi';
-import {BULK_STRINGS, BulkUiStrings} from "@/locales/bulk_ui";
+import {BULK_STRINGS, BulkUiStrings} from "@/locales/bulk-enroll";
 
 
 export function useBulkStrings(locale: Locale): BulkUiStrings {

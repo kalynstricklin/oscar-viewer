@@ -37,7 +37,7 @@ import {
     UsbCandidateDrive,
 } from '@/lib/data/oscar/UsbBackupApi';
 import './UsbBackupManager.css';
-import {USB_COPY} from "@/locales/usb-backup-manager";
+import {USB_COPY} from "@/locales/usb-backups";
 
 function formatByteCount(bytes?: number): string {
     const val = Number(bytes || 0);

@@ -87,7 +87,7 @@ import {
     OnboardingPackDialog,
     useBulkStrings,
 } from '@/app/_components/users/OnboardingInviteDialogs';
-import { USER_ACCESS_COPY } from '@/locales/user-access-manager';
+import { USER_ACCESS_COPY } from '@/locales/users-access';
 
 function formatDateTime(epochMs: number, locale: Locale): string {
     if (!epochMs || epochMs <= 0) return '—';
